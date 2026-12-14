@@ -18,7 +18,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='Waypoint server + chaser controller for turtle1',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
             'waypoint_server = waypoint_chaser.waypoint_server:main',

@@ -22,7 +22,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='ROS Debugging Dojo simulation core',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
             'spawn_robot = dojo_sim.spawn_robot:main',

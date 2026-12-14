@@ -17,7 +17,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='Closed-loop polygon tracer for turtle1',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
             'polygon_tracer = shape_tracer.polygon_tracer:main',

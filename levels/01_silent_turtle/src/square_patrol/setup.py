@@ -17,7 +17,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='Drives turtle1 around a square patrol route',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
             'square_driver = square_patrol.square_driver:main',

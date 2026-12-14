@@ -209,3 +209,6 @@ ros2 doctor --report | ros2 daemon stop; ros2 daemon start
 ## Credits
 Built on open-source work: ROS 2, Gazebo, TurtleBot3 (ROBOTIS), slam_toolbox, Nav2, and
 robot_localization.
+
+## License
+[MIT](LICENSE): free to use, modify, and share. Keep the copyright notice.

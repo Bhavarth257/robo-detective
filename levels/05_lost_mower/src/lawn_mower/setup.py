@@ -15,7 +15,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='Boustrophedon (lawn-mower) coverage pattern for turtlesim',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
             'mower = lawn_mower.mower_node:main',

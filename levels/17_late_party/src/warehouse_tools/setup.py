@@ -18,7 +18,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='Warehouse floor-space reporter',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
             'free_space_reporter = warehouse_tools.free_space_reporter:main',

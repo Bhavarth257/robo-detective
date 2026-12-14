@@ -17,7 +17,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='Bounces turtle1 off the walls and changes pen colour on every bounce',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
             'bouncer = turtle_bouncer.bouncer:main',

@@ -18,7 +18,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='Square patrol using TF for the robot pose',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
             'tf_square_driver = tf_square.tf_square_driver:main',

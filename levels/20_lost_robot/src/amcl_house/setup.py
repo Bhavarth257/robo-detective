@@ -18,7 +18,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='Nav2 + AMCL in the house',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
         ],

@@ -18,7 +18,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='Our own Nav2 navigation launch',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
         ],

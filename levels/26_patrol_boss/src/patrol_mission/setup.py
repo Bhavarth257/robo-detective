@@ -18,7 +18,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='Security patrol mission through the house',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
             'patrol = patrol_mission.patrol:main',

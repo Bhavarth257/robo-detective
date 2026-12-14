@@ -18,7 +18,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='Draws an expanding spiral with turtle1',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
             'spiral_driver = spiral_art.spiral_driver:main',

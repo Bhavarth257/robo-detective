@@ -18,7 +18,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='Drive-to-wall safety demo',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
             'wall_stopper = wall_guard.wall_stopper:main',

@@ -18,7 +18,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='Team SLAM bringup for the house',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
         ],

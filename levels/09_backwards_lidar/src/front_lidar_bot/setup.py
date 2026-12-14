@@ -18,7 +18,7 @@ setup(
     maintainer='dojo',
     maintainer_email='dojo@example.com',
     description='TurtleBot3 with an extra front lidar',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
             'wall_stopper = front_lidar_bot.wall_stopper:main',

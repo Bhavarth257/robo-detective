@@ -5,7 +5,7 @@
   <version>0.1.0</version>
   <description>Nav2 in the house</description>
   <maintainer email="dojo@example.com">dojo</maintainer>
-  <license>Apache-2.0</license>
+  <license>MIT</license>
   <exec_depend>rclpy</exec_depend>
   <exec_depend>launch</exec_depend>
   <exec_depend>launch_ros</exec_depend>
