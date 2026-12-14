@@ -1,0 +1,10 @@
+# TurtleBot3 hardware settings (copied from our other robot's config)
+dojo_spawner:
+  ros__parameters:
+    wheel_separation: 0.287
+    wheel_radius: 0.033
+    left_joint: wheel_left_joint
+    right_joint: wheel_right_joint
+    scan_frame_id: base_scan
+    scan_rate: 5
+    scan_range_max: 3.5

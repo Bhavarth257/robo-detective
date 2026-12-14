@@ -1,0 +1,7 @@
+# Burger + front lidar hardware settings
+dojo_spawner:
+  ros__parameters:
+    wheel_separation: 0.160
+    wheel_radius: 0.033
+    scan_frame_id: base_scan
+    front_laser: true        # red sensor, publishes /front_scan in frame front_laser

@@ -1,0 +1,128 @@
+Panels:
+- Class: rviz_common/Displays
+  Name: Displays
+  Help Height: 0
+- Class: rviz_common/Views
+  Name: Views
+Visualization Manager:
+  Class: ''
+  Displays:
+  - Class: rviz_default_plugins/Grid
+    Name: Grid
+    Enabled: true
+    Cell Size: 1
+    Plane Cell Count: 20
+    Reference Frame: <Fixed Frame>
+    Color: 160; 160; 164
+  - Class: rviz_default_plugins/RobotModel
+    Name: RobotModel
+    Enabled: true
+    Description Source: Topic
+    Description Topic:
+      Value: /robot_description
+      Depth: 5
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Durability Policy: Transient Local
+    Visual Enabled: true
+  - Class: rviz_default_plugins/TF
+    Name: TF
+    Enabled: true
+    Show Names: true
+    Show Axes: true
+    Show Arrows: false
+    Marker Scale: 0.4
+  - Class: rviz_default_plugins/LaserScan
+    Name: LaserScan (/scan)
+    Enabled: true
+    Topic:
+      Value: /scan
+      Depth: 5
+      History Policy: Keep Last
+      Reliability Policy: Best Effort
+      Durability Policy: Volatile
+    Style: Flat Squares
+    Size (m): 0.04
+    Color Transformer: FlatColor
+    Color: 255; 40; 40
+    Decay Time: 0
+  - Class: rviz_default_plugins/LaserScan
+    Name: LaserScan (/front_scan)
+    Enabled: true
+    Topic:
+      Value: /front_scan
+      Depth: 5
+      History Policy: Keep Last
+      Reliability Policy: Best Effort
+      Durability Policy: Volatile
+    Style: Flat Squares
+    Size (m): 0.03
+    Color Transformer: FlatColor
+    Color: 255; 200; 0
+    Decay Time: 0
+  - Class: rviz_default_plugins/Odometry
+    Name: Odometry (/odom)
+    Enabled: true
+    Topic:
+      Value: /odom
+      Depth: 5
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+    Keep: 30
+    Position Tolerance: 0.2
+    Angle Tolerance: 0.3
+    Shape:
+      Value: Arrow
+      Color: 0; 170; 255
+      Shaft Length: 0.25
+      Head Length: 0.08
+      Shaft Radius: 0.02
+      Head Radius: 0.05
+    Covariance:
+      Value: false
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: odom
+    Frame Rate: 30
+  Name: root
+  Tools:
+  - Class: rviz_default_plugins/Interact
+  - Class: rviz_default_plugins/MoveCamera
+  - Class: rviz_default_plugins/Measure
+  - Class: rviz_default_plugins/SetInitialPose
+    Topic:
+      Value: /initialpose
+      Depth: 5
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+  - Class: rviz_default_plugins/SetGoal
+    Topic:
+      Value: /goal_pose
+      Depth: 5
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Current View
+      Scale: 110
+      X: 1.2
+      Y: 0.0
+      Angle: 0
+      Target Frame: <Fixed Frame>
+      Value: TopDownOrtho (rviz_default_plugins)
+    Saved: null
+Window Geometry:
+  Height: 900
+  Width: 1400
+  X: 60
+  Y: 60
+  Displays:
+    collapsed: false
+  Views:
+    collapsed: true

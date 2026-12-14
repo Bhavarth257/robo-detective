@@ -1,0 +1,11 @@
+# Big red spiral
+spiral_driver:
+  ros__parameters:
+    linear_speed: 0.5
+    angular_speed: 1.5
+    growth_rate: 0.25
+    duration: 25.0
+    pen_r: 255
+    pen_g: 30
+    pen_b: 30
+    pen_width: 4

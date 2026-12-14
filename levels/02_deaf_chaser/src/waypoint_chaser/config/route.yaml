@@ -1,0 +1,6 @@
+waypoint_server:
+  ros__parameters:
+    # A square patrol route (turtlesim world units)
+    waypoints_x: [8.5, 8.5, 2.5, 2.5]
+    waypoints_y: [2.5, 8.5, 85.0, 2.5]
+    reach_tolerance: 0.3

@@ -1,0 +1,13 @@
+# colcon output (core and every level)
+build/
+install/
+log/
+# grader scratch workspaces and logs
+.grader/
+# your personal progress - stays on your machine
+.game/progress
+__pycache__/
+*.pyc
+# recordings you make while debugging
+*.db3
+rosbag2_*/
